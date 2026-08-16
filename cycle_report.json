@@ -1,0 +1,3337 @@
+{
+  "steps": [
+    {
+      "name": "recon",
+      "techniques": [
+        "T0846",
+        "T0888"
+      ],
+      "start": "2026-08-15T14:13:34.432118+00:00",
+      "end": "2026-08-15T14:13:53.548616+00:00",
+      "detected": true,
+      "alert_count": 9
+    },
+    {
+      "name": "fdi_attack",
+      "techniques": [
+        "T0836"
+      ],
+      "start": "2026-08-15T14:13:56.644367+00:00",
+      "end": "2026-08-15T14:14:08.971130+00:00",
+      "detected": true,
+      "alert_count": 4
+    },
+    {
+      "name": "dos_quiet",
+      "techniques": [
+        "T0814"
+      ],
+      "start": "2026-08-15T14:14:12.068394+00:00",
+      "end": "2026-08-15T14:14:17.225367+00:00",
+      "detected": false,
+      "alert_count": 0
+    },
+    {
+      "name": "dos_loud",
+      "techniques": [
+        "T0814"
+      ],
+      "start": "2026-08-15T14:14:20.320130+00:00",
+      "end": "2026-08-15T14:14:20.465430+00:00",
+      "detected": true,
+      "alert_count": 1
+    }
+  ],
+  "merged_log": [
+    {
+      "timestamp": "2026-08-12T16:04:54.461864+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:04:54.511707+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:04:57.672259+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:04:57.933124+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:05:00.987177+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:05:01.059795+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:05:04.123269+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:05:04.180167+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:16:32.620924+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:16:32.662617+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:16:35.700375+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:16:35.965886+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:16:39.004235+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:16:39.046285+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:16:42.083111+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:16:42.125493+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:26:23.738504+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:26:23.782942+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:26:26.824004+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:26:27.060589+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:15.290081+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:15.327492+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:48.075513+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:48.114599+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:51.180082+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:51.406018+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:54.441738+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:54.479985+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:57.515950+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:46:57.556817+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:08.032925+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:12.984641+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:16.025466+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:16.239606+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:19.277844+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:19.393311+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:24.427767+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:24.452127+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:27.489432+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:27.610724+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:27.623846+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T16:59:27.654215+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T17:19:11.146340+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:19:16.155892+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_error"
+    },
+    {
+      "timestamp": "2026-08-12T17:23:58.550134+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:03.420248+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:06.462577+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:06.685157+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:09.724163+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:09.843345+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:14.878329+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:14.900331+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:17.935777+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:18.052925+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:18.066787+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T17:24:18.094250+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T17:48:23.737253+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:48:40.686171+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T17:48:43.730298+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:48:56.098220+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T17:48:59.143042+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:48:59.238779+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:49:04.267487+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T17:49:04.293103+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T17:49:07.334119+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:49:07.445058+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T17:49:07.458758+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T17:49:07.487026+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:05.430314+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:22.373793+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:25.421142+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:37.756671+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:40.802481+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:40.948970+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:45.978232+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:46.002543+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:49.047856+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:49.161107+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:49.175267+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T18:17:49.205933+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T19:44:54.975579+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:02.101859+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:05.217280+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:05.471548+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:08.529719+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:08.649269+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:13.688072+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:13.714754+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:16.775815+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:16.932341+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:16.952262+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-12T19:45:16.989203+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:16.028022+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:23.285717+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:26.398071+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:26.644692+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:29.704679+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:29.853461+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:34.886521+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:34.907687+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:37.968847+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:38.077813+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:38.090413+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-15T06:18:38.120369+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T07:47:37.583891+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T07:47:56.828349+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T07:47:59.946874+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T07:48:12.304499+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T07:48:15.373622+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T07:48:15.517536+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-15T07:48:20.549084+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-15T07:48:20.570028+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T07:48:23.641626+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T07:48:23.758104+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-15T07:48:23.773091+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-15T07:48:23.804348+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T08:00:39.230531+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:00:58.223350+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:01.287647+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:13.572731+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:16.639984+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:16.752966+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:21.785223+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:21.807161+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:24.876022+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:24.986239+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:25.000059+00:00",
+      "source": "attacker",
+      "stage": "attack",
+      "technique": "T0814",
+      "detail": "dos_result"
+    },
+    {
+      "timestamp": "2026-08-15T08:01:25.027525+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T08:38:58.728777+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:38:58.933969+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:03.059793+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:03.068284+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:15.099220+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:15.109064+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:15.629650+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:15.664668+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:16.173602+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:16.212025+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:16.721205+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:16.760387+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:17.269086+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:17.304827+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:17.842488+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:20.909603+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:33.224964+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:36.313071+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:41.472347+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:44.543751+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T08:39:44.681198+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T09:08:43.876385+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:08:44.078066+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:08:48.204219+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:08:48.213127+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:00.249016+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:00.257268+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:00.783411+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:00.796085+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:01.309045+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:01.322044+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:01.839204+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:01.854292+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:02.371647+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:02.384230+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:02.929475+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:06.032658+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:18.333075+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:21.403273+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:26.558908+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:29.623393+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:09:29.752029+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:30.046173+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:30.254294+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:34.394147+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:34.403241+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:46.439230+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:46.446917+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:46.967420+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:46.979479+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:47.497752+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:47.511614+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:48.030198+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:48.050297+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:48.577010+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:48.588881+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:49.142006+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T09:25:52.240740+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:26:04.561934+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T09:26:07.634158+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:26:12.798691+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T09:26:15.870809+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T09:26:16.029094+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:27:54.215879+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:27:54.424488+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:27:58.616919+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:27:58.657119+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:28:02.331241+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:28:02.553742+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:28:05.635548+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:28:05.956699+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:28:09.064413+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:28:09.407938+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:48.861863+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:49.071078+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:53.269399+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:53.279661+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:53.303984+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:53.820419+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:53.833071+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:54.350159+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:54.365018+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:54.880241+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:54.892766+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:55.407483+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:55.420735+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:55.971114+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:59.050620+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:30:59.422434+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:31:02.498487+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:31:07.671246+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:31:10.748076+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:31:10.899098+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:56:53.581121+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:56:53.792238+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:56:57.934933+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:56:57.944538+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:09.982243+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:09.991016+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:10.513214+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:10.526179+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:11.044590+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:11.059512+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:11.579286+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:11.591589+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:12.110124+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:12.123334+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:12.670463+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:15.751540+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:28.121809+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:31.208587+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:36.528933+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:39.607196+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T10:57:39.774606+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:17.322725+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:17.515473+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:21.629130+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:21.639138+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:33.676198+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:33.685152+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:34.205501+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:34.218662+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:34.737490+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:34.749931+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:35.267640+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:35.297124+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:35.822797+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:35.835611+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:36.381545+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:39.466243+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:51.751180+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:54.831541+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:05:59.992463+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:06:03.068746+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:06:03.218666+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:11:52.902180+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:11:53.074766+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:11:57.147319+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:11:57.157398+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:09.193080+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:09.203169+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:09.721971+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:09.738789+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:10.259899+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:10.274021+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:10.792407+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:10.805332+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:11.325659+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:11.339191+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:11.887431+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:14.977651+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:27.294341+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:30.373374+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:35.552678+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:38.632367+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:12:38.785731+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:13:26.551298+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.1"
+    },
+    {
+      "timestamp": "2026-08-15T11:13:26.551298+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.2"
+    },
+    {
+      "timestamp": "2026-08-15T11:13:26.551298+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.3"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:50.361646+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:50.552689+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:54.679330+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:54.688672+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:54.715249+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:55.230328+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:55.245663+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:55.762807+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:55.775974+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:56.292535+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:56.306241+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:56.825109+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:56.838399+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:29:57.422202+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:00.506993+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:00.715219+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:03.794195+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:08.964234+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:12.048962+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:12.211315+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:21.827505+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.1"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:21.827606+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.2"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:21.827612+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.3"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:36.275139+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.1"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:36.275175+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.2"
+    },
+    {
+      "timestamp": "2026-08-15T11:30:36.275179+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.3"
+    },
+    {
+      "timestamp": "2026-08-15T11:40:00.915849+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.1"
+    },
+    {
+      "timestamp": "2026-08-15T11:40:00.915849+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.2"
+    },
+    {
+      "timestamp": "2026-08-15T11:40:00.915849+00:00",
+      "source": "attacker",
+      "stage": "normal_traffic",
+      "technique": "N/A",
+      "detail": "poll_10.0.0.3"
+    },
+    {
+      "timestamp": "2026-08-15T11:44:48.647299+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:44:48.827198+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:44:52.949424+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:44:52.960063+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:45:04.995117+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T11:45:05.005245+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:45:05.524698+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:45:05.538831+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:45:06.057461+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:45:06.072758+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T11:45:06.592107+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T11:45:06.607189+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:39.380077+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:39.565263+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:43.672191+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:43.682853+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:43.709808+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:44.230823+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:44.243934+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:44.762644+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:44.786449+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:45.307590+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:45.322770+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:45.840900+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:45.894728+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:46.495661+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:49.593494+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:49.806604+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:52.898745+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:13:58.077546+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T12:14:01.163484+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T12:14:01.312142+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:04.888259+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:05.133770+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:09.404551+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:09.414756+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:09.440881+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:09.957940+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:09.971890+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:10.490405+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:10.509414+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:11.026752+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:11.044240+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:11.565541+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:11.583355+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:12.135807+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:15.297253+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:15.603508+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:18.685474+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:23.879899+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:26.972249+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:15:27.130832+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:36.308274+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:36.469394+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:40.677205+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:40.687430+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:52.723364+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:52.733715+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:53.257054+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:53.271453+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:53.788264+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:53.801411+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:54.320847+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:54.338397+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:54.859497+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:54.872234+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:55.436979+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:27:58.539103+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:28:10.900780+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:28:13.998815+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:28:19.188205+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:28:22.284574+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:28:22.497511+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:20.657124+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:20.865424+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:24.955859+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:24.965943+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:36.996577+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:37.008045+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:37.531759+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:37.551280+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:38.063930+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:38.092866+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:38.608287+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:38.623742+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:39.140513+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:39.159931+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:39.717910+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:42.829033+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:55.203703+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:52:58.296911+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:53:03.490722+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T13:53:06.589789+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T13:53:06.753992+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:00:21.207908+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:00:21.240028+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:00:24.396819+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:00:36.828499+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:23.987493+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:24.182814+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:28.348557+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:28.356862+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:40.387247+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:40.397403+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:40.914078+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:40.925932+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:41.441604+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:41.454096+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:41.970233+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:41.991769+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:42.514160+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:42.603694+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:43.188889+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:46.492813+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:01:59.534012+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:02:02.636271+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:02:07.841985+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:02:10.934628+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:02:11.073105+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:34.432131+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:34.652609+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:38.831608+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846",
+      "detail": "nmap_sweep_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:38.841666+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:41.866962+0000",
+      "source": "suricata",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "ASCEND-PG Recon - Modbus Device ID Query (T0888)"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:44.870194+0000",
+      "source": "suricata",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "ASCEND-PG Recon - Modbus Device ID Query (T0888)"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:47.871688+0000",
+      "source": "suricata",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "ASCEND-PG Recon - Modbus Device ID Query (T0888)"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:50.875090+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_error"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:50.883797+0000",
+      "source": "suricata",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "ASCEND-PG Recon - Modbus Device ID Query (T0888)"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:50.883827+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:51.403462+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:51.415302+0000",
+      "source": "suricata",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "ASCEND-PG Recon - Modbus Device ID Query (T0888)"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:51.415562+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:51.932718+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:51.947054+0000",
+      "source": "suricata",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "ASCEND-PG Recon - Modbus Device ID Query (T0888)"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:51.947338+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:52.464347+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:52.476572+0000",
+      "source": "suricata",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "ASCEND-PG Recon - Modbus Device ID Query (T0888)"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:52.476575+0000",
+      "source": "suricata",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "ASCEND-PG Recon - Modbus Device ID Query (T0888)"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:52.476741+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:52.993240+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:53.006763+0000",
+      "source": "suricata",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "ASCEND-PG Recon - Modbus Device ID Query (T0888)"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:53.007077+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0888",
+      "detail": "device_id_query_result"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:53.548630+00:00",
+      "source": "attacker",
+      "stage": "recon",
+      "technique": "T0846+T0888",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:56.644372+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:13:59.829237+0000",
+      "source": "suricata",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "ASCEND-PG FDI - Holding Register Write (T0836)"
+    },
+    {
+      "timestamp": "2026-08-15T14:14:02.831687+0000",
+      "source": "suricata",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "ASCEND-PG FDI - Holding Register Write (T0836)"
+    },
+    {
+      "timestamp": "2026-08-15T14:14:05.833980+0000",
+      "source": "suricata",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "ASCEND-PG FDI - Holding Register Write (T0836)"
+    },
+    {
+      "timestamp": "2026-08-15T14:14:08.836299+0000",
+      "source": "suricata",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "ASCEND-PG FDI - Holding Register Write (T0836)"
+    },
+    {
+      "timestamp": "2026-08-15T14:14:08.971142+00:00",
+      "source": "attacker",
+      "stage": "fdi_attack",
+      "technique": "T0836",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:14:12.068403+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:14:17.225374+00:00",
+      "source": "attacker",
+      "stage": "dos_quiet",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:14:20.320134+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_start"
+    },
+    {
+      "timestamp": "2026-08-15T14:14:20.465438+00:00",
+      "source": "attacker",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "step_end"
+    },
+    {
+      "timestamp": "2026-08-15T14:24:28.989805+0000",
+      "source": "suricata",
+      "stage": "dos_loud",
+      "technique": "T0814",
+      "detail": "ASCEND-PG DoS - Modbus Request Flood (T0814)"
+    }
+  ]
+}

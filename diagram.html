@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ASCEND-PG Live Testbed View</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/10.1.0/standalone/umd/vis-network.min.js"></script>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 0; background: #f4f6f8; color: #1f2933; }
+  h1 { font-size: 18px; padding: 14px 20px; margin: 0; background: #1f2933; color: #f4f6f8; }
+  #status { font-size: 12px; color: #9aa5b1; padding: 0 20px 10px; }
+  #network { width: 100%; height: 480px; border-bottom: 1px solid #d0d7de; background: #ffffff; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 6px 12px; border-bottom: 1px solid #e1e5ea; }
+  th { background: #eef1f4; position: sticky; top: 0; }
+  #logwrap { max-height: 300px; overflow-y: auto; }
+</style>
+</head>
+<body>
+<h1>ASCEND-PG Testbed — Live View</h1>
+<div id="status">polling every 3s...</div>
+<div id="network"></div>
+<div id="logwrap">
+<table>
+  <thead><tr><th>Timestamp</th><th>Source</th><th>Stage</th><th>Technique</th><th>Detail</th></tr></thead>
+  <tbody id="log-tbody"></tbody>
+</table>
+</div>
+<script>
+  var nodes = new vis.DataSet([{"id": "attacker", "label": "attacker\\n10.0.0.66", "shape": "image", "image": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iMTAiIHk9IjE0IiB3aWR0aD0iNDQiIGhlaWdodD0iMjgiIHJ4PSIyIiBmaWxsPSIjNWEyYTJhIiBzdHJva2U9IiMzYTFhMWEiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxyZWN0IHg9IjE0IiB5PSIxOCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjIwIiBmaWxsPSIjYzk2YjVhIi8+CiAgPHBhdGggZD0iTTIwIDI0IEwyOCAyNCBMMjggMzIgTDIwIDMyIFoiIGZpbGw9IiM1YTJhMmEiLz4KICA8cGF0aCBkPSJNMzIgMjQgTDQ0IDI0IEw0NCAyNyBMMzIgMjcgWiIgZmlsbD0iIzVhMmEyYSIvPgogIDxwYXRoIGQ9Ik0zMiAyOSBMNDAgMjkgTDQwIDMyIEwzMiAzMiBaIiBmaWxsPSIjNWEyYTJhIi8+CiAgPHBhdGggZD0iTTggNDYgTDU2IDQ2IEw1MiA1MiBMMTIgNTIgWiIgZmlsbD0iIzNhMWExYSIvPgo8L3N2Zz4K", "size": 34}, {"id": "switch", "label": "s1", "shape": "image", "image": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iNiIgeT0iMjQiIHdpZHRoPSI1MiIgaGVpZ2h0PSIxNiIgcng9IjIiIGZpbGw9IiM0NTRmNWIiIHN0cm9rZT0iIzI2MmMzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMTEiIHk9IjI5IiB3aWR0aD0iNCIgaGVpZ2h0PSI2IiBmaWxsPSIjOGZiNGQ5Ii8+CiAgPHJlY3QgeD0iMTgiIHk9IjI5IiB3aWR0aD0iNCIgaGVpZ2h0PSI2IiBmaWxsPSIjOGZiNGQ5Ii8+CiAgPHJlY3QgeD0iMjUiIHk9IjI5IiB3aWR0aD0iNCIgaGVpZ2h0PSI2IiBmaWxsPSIjOGZiNGQ5Ii8+CiAgPHJlY3QgeD0iMzIiIHk9IjI5IiB3aWR0aD0iNCIgaGVpZ2h0PSI2IiBmaWxsPSIjOGZiNGQ5Ii8+CiAgPHJlY3QgeD0iMzkiIHk9IjI5IiB3aWR0aD0iNCIgaGVpZ2h0PSI2IiBmaWxsPSIjOGZiNGQ5Ii8+CiAgPHJlY3QgeD0iNDYiIHk9IjI5IiB3aWR0aD0iNCIgaGVpZ2h0PSI2IiBmaWxsPSIjOGZiNGQ5Ii8+Cjwvc3ZnPgo=", "size": 30}, {"id": "scada", "label": "scada\\n10.0.0.10", "shape": "image", "image": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iOCIgeT0iMTAiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMiIgcng9IjIiIGZpbGw9IiMyZjNiNTIiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMTIiIHk9IjE0IiB3aWR0aD0iNDAiIGhlaWdodD0iMjQiIGZpbGw9IiM3ZmE4ZDkiLz4KICA8cmVjdCB4PSIyMCIgeT0iMTgiIHdpZHRoPSIyNCIgaGVpZ2h0PSIzIiBmaWxsPSIjMmYzYjUyIi8+CiAgPHJlY3QgeD0iMjAiIHk9IjIzIiB3aWR0aD0iMTYiIGhlaWdodD0iMyIgZmlsbD0iIzJmM2I1MiIvPgogIDxyZWN0IHg9IjIwIiB5PSIyOCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjMiIGZpbGw9IiMyZjNiNTIiLz4KICA8cmVjdCB4PSIyNyIgeT0iNDIiIHdpZHRoPSIxMCIgaGVpZ2h0PSI4IiBmaWxsPSIjM2I0YTVhIi8+CiAgPHJlY3QgeD0iMTgiIHk9IjUwIiB3aWR0aD0iMjgiIGhlaWdodD0iNCIgcng9IjEiIGZpbGw9IiMxZjI5MzMiLz4KPC9zdmc+Cg==", "size": 34}, {"id": "ids", "label": "suricata IDS", "shape": "image", "image": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHBhdGggZD0iTTMyIDYgTDU0IDE0IEw1NCAzMCBDNTQgNDQgNDQgNTQgMzIgNTggQzIwIDU0IDEwIDQ0IDEwIDMwIEwxMCAxNCBaIgogICAgICAgIGZpbGw9IiMyZDVhNGEiIHN0cm9rZT0iIzFhMzMyYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHBhdGggZD0iTTMyIDEyIEw0OCAxOCBMNDggMzAgQzQ4IDQxIDQwIDQ5IDMyIDUyIEMyNCA0OSAxNiA0MSAxNiAzMCBMMTYgMTggWiIKICAgICAgICBmaWxsPSIjNWZhZThmIi8+CiAgPHBhdGggZD0iTTI0IDMxIEwyOSAzNiBMNDAgMjQiIHN0cm9rZT0iIzFhMzMyYSIgc3Ryb2tlLXdpZHRoPSIzLjUiCiAgICAgICAgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=", "size": 34}, {"id": "plc1", "label": "plc1\\n10.0.0.1", "shape": "image", "image": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI0NCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9IiMzYjRhNWEiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjEyIiB3aWR0aD0iMzIiIGhlaWdodD0iNiIgcng9IjEiIGZpbGw9IiM4ZmI0ZDkiLz4KICA8cmVjdCB4PSIxNiIgeT0iMjIiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0IiByeD0iMSIgZmlsbD0iIzVjNzg5MyIvPgogIDxyZWN0IHg9IjE2IiB5PSIyOSIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQiIHJ4PSIxIiBmaWxsPSIjNWM3ODkzIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjM2IiB3aWR0aD0iMzIiIGhlaWdodD0iNCIgcng9IjEiIGZpbGw9IiM1Yzc4OTMiLz4KICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjQ3IiByPSIzIiBmaWxsPSIjNGNhZjZhIi8+CiAgPGNpcmNsZSBjeD0iMzAiIGN5PSI0NyIgcj0iMyIgZmlsbD0iI2UwYTgzZCIvPgogIDxjaXJjbGUgY3g9IjQwIiBjeT0iNDciIHI9IjMiIGZpbGw9IiNjOTQ4M2IiLz4KPC9zdmc+Cg==", "size": 30}, {"id": "plc2", "label": "plc2\\n10.0.0.2", "shape": "image", "image": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI0NCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9IiMzYjRhNWEiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjEyIiB3aWR0aD0iMzIiIGhlaWdodD0iNiIgcng9IjEiIGZpbGw9IiM4ZmI0ZDkiLz4KICA8cmVjdCB4PSIxNiIgeT0iMjIiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0IiByeD0iMSIgZmlsbD0iIzVjNzg5MyIvPgogIDxyZWN0IHg9IjE2IiB5PSIyOSIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQiIHJ4PSIxIiBmaWxsPSIjNWM3ODkzIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjM2IiB3aWR0aD0iMzIiIGhlaWdodD0iNCIgcng9IjEiIGZpbGw9IiM1Yzc4OTMiLz4KICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjQ3IiByPSIzIiBmaWxsPSIjNGNhZjZhIi8+CiAgPGNpcmNsZSBjeD0iMzAiIGN5PSI0NyIgcj0iMyIgZmlsbD0iI2UwYTgzZCIvPgogIDxjaXJjbGUgY3g9IjQwIiBjeT0iNDciIHI9IjMiIGZpbGw9IiNjOTQ4M2IiLz4KPC9zdmc+Cg==", "size": 30}, {"id": "plc3", "label": "plc3\\n10.0.0.3", "shape": "image", "image": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI0NCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9IiMzYjRhNWEiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjEyIiB3aWR0aD0iMzIiIGhlaWdodD0iNiIgcng9IjEiIGZpbGw9IiM4ZmI0ZDkiLz4KICA8cmVjdCB4PSIxNiIgeT0iMjIiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0IiByeD0iMSIgZmlsbD0iIzVjNzg5MyIvPgogIDxyZWN0IHg9IjE2IiB5PSIyOSIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQiIHJ4PSIxIiBmaWxsPSIjNWM3ODkzIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjM2IiB3aWR0aD0iMzIiIGhlaWdodD0iNCIgcng9IjEiIGZpbGw9IiM1Yzc4OTMiLz4KICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjQ3IiByPSIzIiBmaWxsPSIjNGNhZjZhIi8+CiAgPGNpcmNsZSBjeD0iMzAiIGN5PSI0NyIgcj0iMyIgZmlsbD0iI2UwYTgzZCIvPgogIDxjaXJjbGUgY3g9IjQwIiBjeT0iNDciIHI9IjMiIGZpbGw9IiNjOTQ4M2IiLz4KPC9zdmc+Cg==", "size": 30}, {"id": "plc4", "label": "plc4\\n10.0.0.4", "shape": "image", "image": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI0NCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9IiMzYjRhNWEiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjEyIiB3aWR0aD0iMzIiIGhlaWdodD0iNiIgcng9IjEiIGZpbGw9IiM4ZmI0ZDkiLz4KICA8cmVjdCB4PSIxNiIgeT0iMjIiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0IiByeD0iMSIgZmlsbD0iIzVjNzg5MyIvPgogIDxyZWN0IHg9IjE2IiB5PSIyOSIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQiIHJ4PSIxIiBmaWxsPSIjNWM3ODkzIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjM2IiB3aWR0aD0iMzIiIGhlaWdodD0iNCIgcng9IjEiIGZpbGw9IiM1Yzc4OTMiLz4KICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjQ3IiByPSIzIiBmaWxsPSIjNGNhZjZhIi8+CiAgPGNpcmNsZSBjeD0iMzAiIGN5PSI0NyIgcj0iMyIgZmlsbD0iI2UwYTgzZCIvPgogIDxjaXJjbGUgY3g9IjQwIiBjeT0iNDciIHI9IjMiIGZpbGw9IiNjOTQ4M2IiLz4KPC9zdmc+Cg==", "size": 30}, {"id": "plc5", "label": "plc5\\n10.0.0.5", "shape": "image", "image": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI0NCIgaGVpZ2h0PSI1MiIgcng9IjMiIGZpbGw9IiMzYjRhNWEiIHN0cm9rZT0iIzFmMjkzMyIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjEyIiB3aWR0aD0iMzIiIGhlaWdodD0iNiIgcng9IjEiIGZpbGw9IiM4ZmI0ZDkiLz4KICA8cmVjdCB4PSIxNiIgeT0iMjIiIHdpZHRoPSIzMiIgaGVpZ2h0PSI0IiByeD0iMSIgZmlsbD0iIzVjNzg5MyIvPgogIDxyZWN0IHg9IjE2IiB5PSIyOSIgd2lkdGg9IjMyIiBoZWlnaHQ9IjQiIHJ4PSIxIiBmaWxsPSIjNWM3ODkzIi8+CiAgPHJlY3QgeD0iMTYiIHk9IjM2IiB3aWR0aD0iMzIiIGhlaWdodD0iNCIgcng9IjEiIGZpbGw9IiM1Yzc4OTMiLz4KICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjQ3IiByPSIzIiBmaWxsPSIjNGNhZjZhIi8+CiAgPGNpcmNsZSBjeD0iMzAiIGN5PSI0NyIgcj0iMyIgZmlsbD0iI2UwYTgzZCIvPgogIDxjaXJjbGUgY3g9IjQwIiBjeT0iNDciIHI9IjMiIGZpbGw9IiNjOTQ4M2IiLz4KPC9zdmc+Cg==", "size": 30}]);
+  var edges = new vis.DataSet([{"id": "link-plc1", "from": "plc1", "to": "switch", "color": {"color": "#9aa5b1"}, "width": 1}, {"id": "link-plc2", "from": "plc2", "to": "switch", "color": {"color": "#9aa5b1"}, "width": 1}, {"id": "link-plc3", "from": "plc3", "to": "switch", "color": {"color": "#9aa5b1"}, "width": 1}, {"id": "link-plc4", "from": "plc4", "to": "switch", "color": {"color": "#9aa5b1"}, "width": 1}, {"id": "link-plc5", "from": "plc5", "to": "switch", "color": {"color": "#9aa5b1"}, "width": 1}, {"id": "link-attacker", "from": "attacker", "to": "switch", "color": {"color": "#9aa5b1"}, "width": 1}, {"id": "link-scada", "from": "scada", "to": "switch", "color": {"color": "#9aa5b1"}, "width": 1}, {"id": "link-ids", "from": "ids", "to": "switch", "color": {"color": "#9aa5b1"}, "width": 1, "dashes": true}]);
+  var container = document.getElementById('network');
+  var data = { nodes: nodes, edges: edges };
+  var options = {
+    physics: { enabled: true, stabilization: { iterations: 80 } },
+    interaction: { zoomView: true, dragView: true },
+    nodes: { font: { size: 12, color: '#1f2933' } },
+    edges: { smooth: { type: 'continuous' } }
+  };
+  var network = new vis.Network(container, data, options);
+
+  function fetchJson(path) {
+    return fetch(path, { cache: 'no-store' })
+      .then(function(r) { return r.ok ? r.json() : null; })
+      .catch(function() { return null; });
+  }
+
+  function updateGraph(report) {
+    ['active', 'active-ids'].forEach(function(id) {
+      if (edges.get(id)) edges.remove(id);
+    });
+
+    if (!report || !report.steps || report.steps.length === 0) return;
+    var last = report.steps[report.steps.length - 1];
+    if (last.name !== 'recon' && last.name !== 'fdi_attack' && last.name !== 'dos_attack') return;
+
+    var detected = last.detected;
+    var color = detected ? '#2d5a4a' : '#8a3a2a';
+    var label = last.techniques.join('+') + ' - ' + (detected ? 'DETECTED' : 'NOT DETECTED');
+
+    edges.add({ id: 'active', from: 'attacker', to: 'plc1', color: { color: color },
+                width: 4, label: label, font: { size: 11, color: color } });
+    if (detected) {
+      edges.add({ id: 'active-ids', from: 'switch', to: 'ids',
+                  color: { color: color }, width: 3 });
+    }
+  }
+
+  function updateLogTable(events, report) {
+    var rows = [];
+    (events || []).forEach(function(ev) {
+      rows.push([ev.timestamp || '', 'attacker', ev.stage || '', ev.technique || '', ev.action || '']);
+    });
+    if (report && report.steps) {
+      report.steps.forEach(function(step) {
+        var verdict = step.detected ? 'DETECTED' : 'NOT DETECTED';
+        rows.push([step.end, 'suricata', step.name, step.techniques.join('+'), verdict]);
+      });
+    }
+    rows.sort(function(a, b) { return (a[0] || '').localeCompare(b[0] || ''); });
+    rows = rows.slice(-25);
+
+    var tbody = document.getElementById('log-tbody');
+    tbody.innerHTML = rows.map(function(r) {
+      return '<tr><td>' + r.join('</td><td>') + '</td></tr>';
+    }).join('');
+  }
+
+  function fetchAndUpdate() {
+    Promise.all([fetchJson('log_store.json'), fetchJson('cycle_report.json')])
+      .then(function(results) {
+        var events = results[0];
+        var report = results[1];
+        var ok = events !== null || report !== null;
+        document.getElementById('status').textContent =
+          ok ? ('last updated ' + new Date().toLocaleTimeString())
+             : 'waiting for log_store.json / cycle_report.json (serve via http.server, not file://)';
+        updateGraph(report);
+        updateNormalTraffic(events);
+        updateLogTable(events, report);
+      });
+  }
+
+  function updateNormalTraffic(events) {
+    var now = Date.now();
+    var recentTargets = {};
+    (events || []).forEach(function(ev) {
+      if (ev.stage === 'normal_traffic' && ev.target) {
+        var ts = new Date(ev.timestamp).getTime();
+        if (now - ts < 5000) recentTargets[ev.target] = true;
+      }
+    });
+    var ipToId = {'10.0.0.1':'plc1','10.0.0.2':'plc2','10.0.0.3':'plc3','10.0.0.4':'plc4','10.0.0.5':'plc5'};
+    var anyRecent = Object.keys(recentTargets).length > 0;
+    edges.update({id:'link-scada', color:{color: anyRecent ? '#3a6ea5' : '#9aa5b1'}, width: anyRecent?2:1});
+    Object.keys(ipToId).forEach(function(ip){
+      var id = 'link-' + ipToId[ip];
+      var active = recentTargets[ip];
+      edges.update({id:id, color:{color: active ? '#3a6ea5' : '#9aa5b1'}, width: active?2:1});
+    });
+  }
+
+  fetchAndUpdate();
+  setInterval(fetchAndUpdate, 3000);
+</script>
+</body>
+</html>
